@@ -11,6 +11,6 @@
 
 <p align="center">
   <a href="https://contreebution.vercel.app/?u=repositoryNiJani">
-    <img src="https://contreebution.vercel.app/api/tree?user=repositoryNiJani&type=sakura" alt="My ConTreebution tree" width="480">
+    <img src="[https://contreebution.vercel.app/api/tree?user=repositoryNiJani&type=sakura](https://contreebution.vercel.app/index.html?u=repositoryNiJani&type=narra&season=spring)" alt="My ConTreebution tree" width="480">
   </a>
 </p>
